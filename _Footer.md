@@ -1,5 +1,0 @@
-# Goal
-
-# Features
-
-# Acceptance Criteria
